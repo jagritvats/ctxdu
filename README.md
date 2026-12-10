@@ -2,6 +2,9 @@
 
 `ncdu` for your coding agent's context window and Zombie MCP tax. A single local Rust binary that reads session logs and MCP configs from Claude Code, Codex CLI, OpenCode, and Gemini CLI, then shows where context tokens actually went. Nothing leaves your machine.
 
+![ctxdu demo summary](assets/ctxdu_demo_summary.png)
+*Output from `ctxdu demo --summary` showing context attribution, top offenders, and unused MCP servers.*
+
 ## Build and run
 
 ```sh
